@@ -1,3 +1,4 @@
+// src/types/index.ts
 // Tip tanımları
 export type Goal = {
   id: string;
@@ -8,6 +9,11 @@ export type Goal = {
   dailyTarget: number;
   currentCount: number;
   unit: string;
+  // İlerleme Takibi Alanları
+  lastUpdated: string;      // YYYY-MM-DD
+  streak: number;           // Kesintisiz gün sayısı
+  missedCount: number;      // Kaçırılan gün sayısı
+  // YZ Koçluk Alanları
   yzSuggestion?: string;
   yzTrend?: 'up' | 'down' | 'neutral';
 };
